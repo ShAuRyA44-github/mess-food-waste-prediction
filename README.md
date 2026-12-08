@@ -1,4 +1,4 @@
-# Mess Food Waste Prediction — Beginner Starter
+# Mess Food Waste Prediction 
 
 A small educational Streamlit app that predicts meal attendance and leftover cooked food. The included data is **synthetic**; it does not describe an actual mess. Predictions are demonstrations until evaluated with real records. Use staff judgment for planning.
 
@@ -70,8 +70,3 @@ Features used by both models are the day of week, meal, menu, holiday status, re
 - Decide on an uncertainty margin with staff before suggesting quantities; validate it on real data.
 - Add access control and tests before deploying for other people.
 
-## 7. CV wording — after you have actually built and measured it
-
-“Built a mess meal forecasting dashboard using Python, scikit-learn and Streamlit; trained models to estimate attendance and leftover food and evaluated them against a baseline on later meal records.”
-
-Add metrics only after measuring them, and explicitly say if results used simulated data.
